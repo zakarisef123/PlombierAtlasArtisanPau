@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plombier-pau.atlas-artisans.com/sitemap.xml
